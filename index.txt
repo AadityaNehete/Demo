@@ -1,0 +1,4 @@
+"Q!. What is java" 
+"A1. Java is object oriented programming language" 
+"Q2. What is OOPS" 
+"A2. OOPS stands for object oriented programming" 
